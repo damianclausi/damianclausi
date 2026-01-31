@@ -1,16 +1,27 @@
-## Hi there 👋
+# > damian_clausi.sh
 
-<!--
-**damianclausi/damianclausi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Software Developer | Fullstack & Cloud Enthusiast
 
-Here are some ideas to get you started:
+### [ system --info ]
+- **Core:** Node.js | React | Python
+- **Infra:** Linux | Docker | Git
+- **Status:** 🚀 Preparing for: AWS Certified Developer - Associate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [ projects --latest ]
+- **management-system-coop:** Fullstack app (Node/React) with Supabase & Vercel.
+- **el-lector-voraz:** Academic Fullstack project (Architecture & Logic).
+- **home-server-lab:** Debian server automation with Docker.
+
+### [ logs --recent ]
+```
+[2026-01-26] deploying-supabase-vercel.md
+[2025-12-25] debian-home-server.md
+[2025-11-15] aws-developer-associate-notes.md
+```
+→ [Read more on damianclausi.github.io](https://damianclausi.github.io/#logs)
+
+### [ network --connect ]
+[Portfolio](https://damianclausi.github.io) | [LinkedIn](https://linkedin.com/in/damianclausi) | [Email](mailto:damian.clausi@gmail.com)
+
+---
+*Building robust solutions through clean code and cloud infrastructure.*
